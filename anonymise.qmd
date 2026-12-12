@@ -18,7 +18,7 @@ I think these data were collated by One.
 ```{r}
 main_tbl <- readxl::read_xlsx(
   projr::projr_path_get(
-    "data-raw-private", "02_Feb.xlsx"
+    "raw-private", "02_Feb.xlsx"
   )
 )
 ```
@@ -212,7 +212,7 @@ This is for protocol `C-035-456`.
 ```{r}
 h56_tbl <- readxl::read_xlsx(
   projr::projr_path_get(
-    "data-raw-private", "161115_All H56-035 data.xlsx"
+    "raw-private", "161115_All H56-035 data.xlsx"
   )
 )
 ```
@@ -279,7 +279,7 @@ This is for protocol `THYB-04`.
 
 ```{r}
 h1_tbl_bool <- readr::read_delim(
-  projr::projr_path_get("data-raw-private", "H1 THYB04-Cyto Boolean Freq_Merged.txt"), delim = "\t"
+  projr::projr_path_get("raw-private", "H1 THYB04-Cyto Boolean Freq_Merged.txt"), delim = "\t"
 )
 h1_tbl_bool_pid <- h1_tbl_bool |>
   dplyr::group_by(SubjectID) |>
@@ -293,7 +293,7 @@ h1_tbl_bool_sample <- h1_tbl_bool |>
   dplyr::ungroup()
 
 h1_tbl_total <- readr::read_delim(
-  projr::projr_path_get("data-raw-private", "H1 THYB04-Total Cytok Freq_Merged.txt"), delim = "\t"
+  projr::projr_path_get("raw-private", "H1 THYB04-Total Cytok Freq_Merged.txt"), delim = "\t"
 )
 h1_tbl_total_pid <- h1_tbl_total |>
   dplyr::group_by(SubjectID) |>
@@ -334,7 +334,7 @@ Here, we only have information for 56 pids, however, from group 1:
 ```{r}
 h1_tbl_fl <- readxl::read_xlsx(
   projr::projr_path_get(
-    "data-raw-private", "H1.Data.Stat.2015.04.14FL.xlsx"
+    "raw-private", "H1.Data.Stat.2015.04.14FL.xlsx"
   )
 )
 h1_tbl_fl_pid <- h1_tbl_fl |>

@@ -1,10 +1,12 @@
 directories:
-  data-raw-public:
+  raw-public:
     path: _data_raw/public
-  data-raw-private:
+  raw-private:
     path: _data_raw/private
-  data-raw-other:
+  raw-other:
     path: _data_raw/other
+  scripts:
+    path: scripts/R
   cache:
     path: _tmp
   output-private:
@@ -14,33 +16,8 @@ directories:
   docs:
     path: _site
 build:
-  github:
-    latest:
-      content:
-      - data-raw-public
-      - output-public
-      structure: latest
-      send:
-        version-source: none
-  osf:
-    latest-public:
-      content:
-      - data-raw-public
-      - output-public
-      path: DataTidy/latest
-      structure: latest
-      id: fsq4b
-      send:
-        version-source: none
-    latest-private:
-      content:
-      - data-raw-private
-      - data-raw-other
-      - docs
-      - output-private
-      path: DataTidy/latest
-      structure: latest
-      id: gzt24
-      send:
-        version-source: none
-
+  scripts:
+    - scripts/R/process.R
+  readme: false
+  renv: never
+  git: false

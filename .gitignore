@@ -20,3 +20,9 @@ _data_raw/other/**
 
 /.quarto/
 
+
+/_data_raw/
+/_output/
+/.projr/recovery/
+/.projr/dev/
+/.projr/v*/

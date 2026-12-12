@@ -24,28 +24,35 @@ Note that this is a more reproducible version of the GitHub repository `MiguelRo
 
 ## Installation
 
-To install VaccCompData, run:
-
-```{r echo = TRUE, eval = FALSE}
-remotes::install_github("MiguelRodo/VaccCompData")
+```r
+install.packages("DataTidy19RodoVaccComp", repos = c(
+  "https://satvilab.r-universe.dev", "https://cloud.r-project.org"
+))
+data("join17IncITbl", package = "DataTidy19RodoVaccComp")
 ```
 
-The processed data can be loaded as normal datasets from an R package.
+## Reproduce the public datasets
 
-## Reproducing
+In a clean checkout with R 4.6.2, run the following commands from the
+repository root. The archive contains the public inputs and reference
+tables. No private inputs or upload credentials are required.
 
-The raw data are kept in the release `input` on GitHub, and must be saved to the `data-raw-public` directory (as specified in `_projr.yml`) to run the data.
-
-Then run `projr::projr_build_dev()` to rebuild the projects.
-The project outputs will be saved to the `cache` directory (as specified in `_projr.yml`).
-
-The schematic describes data processing by stage, specifying the outputs and processing files and providing details. 
-```{r pressure, echo=FALSE, out.width = '100%', results = "asis"}
-knitr::include_graphics(
-  projr::projr_path_get("data-raw-public", "img", "Data_Prep_Flow.png")
-)
+```r
+renv::restore()
+source("scripts/fetch-public.R")
+projr::projr_build_dev(project = getwd())
 ```
 
+The lockfile pins projr 0.23.3. The build runs `scripts/R/process.R` and
+checks the processed table against the archived reference. Look under
+`.projr/v1.9.2/data/` for the staged datasets and `output-public/` in
+the same build directory for separate vaccine and megapool CSV files.
+The development build leaves the packaged datasets unchanged.
+
+`anonymise.qmd` is a separate restricted-input procedure. The default
+build excludes it and has no publication destinations. Earlier destination
+settings and the historical R 4.3.3 lockfile are kept in `scripts/legacy/`
+for reference.
 
 ## Raw data
 

@@ -29,3 +29,17 @@
 ^_data_raw/other$
 # End of projr section
 
+^\.projr$
+^\.github$
+^\.devcontainer$
+^scripts$
+^_data_raw$
+^_output$
+^_projr.*$
+^_dependencies\.R$
+^manifest\.csv$
+^.*\.qmd$
+^VERSION$
+^\.Renviron$
+^\.Rprofile$
+^\.gitpod\.yml$

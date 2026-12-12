@@ -5,7 +5,7 @@ currObjVec <- ls()
 
 # read in data
 fileLoc <- projr::projr_path_get(
-  "data-raw-public", "bcg.xlsx"
+  "raw-public", "bcg.xlsx"
 )
 cd8Tbl <- as_tibble(read.xlsx(fileLoc, sheet = "CD8"))
 
