@@ -1,8 +1,9 @@
 Package: DataTidy19RodoVaccComp
 Title: Processing data for Rodo (2019) TB vaccine candidate comparison paper
 Version: 1.9.2
-Authors@R: person("Miguel", "Rodo", , "miguel.rodo@uct.ac.za", role = c("aut", "cre"))
-Maintainer: Miguel Rodo <miguel.rodo@uct.ac.za>
+Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
+Maintainer: Miguel J. Rodo <miguel.rodo@outlook.com>
 Description: Processing data for Rodo (2019) TB vaccine candidate comparison paper
 License: CC BY 4.0
 URL: https://github.com/SATVILab/DataTidy19RodoVaccComp/#readme
