@@ -43,3 +43,5 @@
 ^\.Renviron$
 ^\.Rprofile$
 ^\.gitpod\.yml$
+^AGENTS\.md$
+^\.agents$
