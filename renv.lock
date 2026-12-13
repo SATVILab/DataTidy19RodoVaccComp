@@ -281,14 +281,14 @@
     },
     "projr": {
       "Package": "projr",
-      "Version": "0.23.3",
+      "Version": "0.25.0",
       "Source": "GitHub",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
       "RemoteUsername": "SATVILab",
       "RemoteRepo": "projr",
-      "RemoteRef": "v0.23.3",
-      "RemoteSha": "27338706d12a5e6b89c0e90a09c50dba1f7e49d0"
+      "RemoteRef": "v0.25.0",
+      "RemoteSha": "11970bc74a7829897d22d1719f975f1c844ebf49"
     },
     "ps": {
       "Package": "ps",
